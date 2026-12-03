@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://adithyaneurallab.github.io/Webpage/sitemap.xml
