@@ -1,0 +1,23 @@
+2. Security Steps & Status (What I Did vs. What You Need to Do)
+Done by me:
+Added Referrer-Policy meta tag across all HTML pages.
+Created _headers with X-Content-Type-Options, X-Frame-Options, Referrer-Policy, and Permissions-Policy.
+To be done at hosting/DNS level (cannot be done in local files):
+Enforce HTTPS / HSTS: Enable automatic HTTPS and "Force HTTPS" in your hosting provider (Netlify, Cloudflare Pages, or GitHub Pages).
+Content Security Policy (CSP): If you want a strict CSP header, configure it in your host's dashboard or _headers once your final domain and external font/link origins (fonts.googleapis.com, fonts.gstatic.com) are set.
+Exclude private/source folders: Do not upload the description/ folder (Description.docx) to your public web root when deploying.
+
+
+3. Steps for Deployment
+Clean up before upload: Make sure description/ is excluded (or moved outside g:\Website) so Description.docx isn't publicly served.
+Choose a static host (recommended free options with automatic HTTPS and _headers support):
+Netlify or Cloudflare Pages: Drag-and-drop the g:\Website folder in their dashboard, or push to a GitHub repository and connect it for automatic deploys. Both automatically read _headers and provision free SSL/TLS certificates.
+GitHub Pages: Push g:\Website to a GitHub repo and enable Pages in Settings → Pages (note: GitHub Pages does not read _headers, so Cloudflare in front of it or Netlify/Cloudflare Pages is preferred).
+Custom Domain (optional): Point your domain's DNS (A / CNAME) to the host and enable Force HTTPS.
+
+
+4. Suggested Additional Improvements
+SEO & Social Sharing: Add Open Graph (og:title, og:description, og:image) and Twitter Card meta tags, plus a sitemap.xml and robots.txt.
+Performance: Optimize/compress images in Photos/ (e.g., convert large PNG/JPGs to WebP and add loading="lazy" on below-the-fold images).
+Accessibility & 404: Add a custom 404.html page so broken links still match your site's navigation and theme.
+Contact Form: If contact.html only has static links, you can add a serverless form (e.g., Netlify Forms or Formspree) so visitors can message you directly without exposing your email to scrapers.

@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <script>
+    try {
+      const savedTheme = localStorage.getItem("color-scheme");
+      if (savedTheme === "light" || savedTheme === "dark") {
+        document.querySelector('meta[name="color-scheme"]').content = savedTheme;
+      }
+    } catch {
+      // Ignore storage access errors in restricted contexts.
+    }
+  </script>
+  <title>Adithya M — Assistant Professor &amp; AI/ML Researcher</title>
+  <meta name="description" content="Academic and engineering portfolio of Adithya M, Assistant Professor in Computer Science and Engineering at Canara Engineering College, Mangaluru.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f5c5c'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia, serif' font-size='28' font-weight='700' fill='%23faf8f5'%3EAM%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a href="#hero-heading" class="skip-link visually-hidden">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Adithya M, home">
+        <span class="brand-mark" aria-hidden="true">AM</span>
+        <span class="brand-name">Adithya M</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <button
+          class="menu-button"
+          type="button"
+          popovertarget="site-menu"
+          popovertargetaction="toggle"
+          aria-controls="site-menu"
+        >
+          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+          <span>Menu</span>
+        </button>
+
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="index.html" class="nav-link" aria-current="page">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="experience.html" class="nav-link">Experience</a></li>
+          <li><a href="research.html" class="nav-link">Research</a></li>
+          <li><a href="projects.html" class="nav-link">Projects</a></li>
+          <li><a href="events.html" class="nav-link">Events</a></li>
+          <li><a href="talks.html" class="nav-link">Talks</a></li>
+          <li><a href="credentials.html" class="nav-link">Credentials</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle color theme">
+          <span class="theme-option theme-option--to-dark">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+            </svg>
+            <span class="visually-hidden">Switch to dark theme</span>
+          </span>
+          <span class="theme-option theme-option--to-light">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+            </svg>
+            <span class="visually-hidden">Switch to light theme</span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Assistant Professor · Computer Science &amp; Engineering
+          </p>
+          <h1 id="hero-heading" tabindex="-1">
+            Adithya M
+          </h1>
+          <p class="hero-lead">
+            Educator and researcher at <strong>Canara Engineering College, Mangaluru</strong>, dedicated to applying artificial intelligence, deep learning, computer vision, and big data analytics to real-world engineering challenges.
+          </p>
+          <div class="hero-actions">
+            <a href="contact.html" class="button button--primary">Get in Touch</a>
+            <a href="research.html" class="button button--secondary">Explore Research &amp; Works</a>
+            <button type="button" class="button button--ghost" id="print-cv-btn">
+              <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 9V2h12v7"/>
+                <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+                <rect width="12" height="8" x="6" y="14"/>
+              </svg>
+              Print Summary
+            </button>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Academic Profile Snapshot">
+          <div class="profile-header">
+            <img
+              src="Photos/Adithya%20M.jpg"
+              alt="Portrait of Adithya M"
+              class="profile-avatar"
+              width="387"
+              height="504"
+              fetchpriority="high"
+            >
+            <div class="profile-identity">
+              <p class="profile-identity-name">Adithya M</p>
+              <p class="profile-identity-role">Assistant Professor, CSE</p>
+            </div>
+          </div>
+
+          <dl class="snapshot-list">
+            <div class="snapshot-item">
+              <dt>Affiliation</dt>
+              <dd>Canara Engineering College, Mangaluru</dd>
+            </div>
+            <div class="snapshot-item">
+              <dt>Faculty Since</dt>
+              <dd>July 2025 – Present</dd>
+            </div>
+            <div class="snapshot-item">
+              <dt>Highest Degree</dt>
+              <dd>M.Tech CSE · NMAMIT, Nitte (CGPA 8.19)</dd>
+            </div>
+            <div class="snapshot-item">
+              <dt>Primary Focus</dt>
+              <dd>AI, Deep Learning, Vision &amp; Big Data</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+
+      <div class="container">
+        <ul class="highlights-bar" aria-label="Career Highlights">
+          <li class="highlight-stat">
+            <span class="stat-value">CSRG</span>
+            <span class="stat-label">Funded Research Grant (In Progress)</span>
+          </li>
+          <li class="highlight-stat">
+            <span class="stat-value">Patent</span>
+            <span class="stat-label">IoT Fleet OTA Framework Selected</span>
+          </li>
+          <li class="highlight-stat">
+            <span class="stat-value">6+</span>
+            <span class="stat-label">Published &amp; Under-Review Papers</span>
+          </li>
+          <li class="highlight-stat">
+            <span class="stat-value">18+</span>
+            <span class="stat-label">FDPs &amp; Verified Certifications</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--tinted" aria-labelledby="divisions-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Portfolio Directory</p>
+          <h2 id="divisions-heading">Explore by Division</h2>
+        </div>
+
+        <div class="divisions-grid">
+          <a href="about.html" class="division-link">
+            <article class="division-card">
+              <span class="division-kicker">01 · Profile</span>
+              <h3>About &amp; Focus</h3>
+              <p>Academic biography, core research interests in AI &amp; computer vision, and undergraduate courses taught.</p>
+              <span class="division-cta">View profile →</span>
+            </article>
+          </a>
+
+          <a href="experience.html" class="division-link">
+            <article class="division-card">
+              <span class="division-kicker">02 · Journey</span>
+              <h3>Experience &amp; Training</h3>
+              <p>Faculty roles at CEC Mangaluru, QSpiders/Test Yantra industrial training, and industry internships.</p>
+              <span class="division-cta">View experience →</span>
+            </article>
+          </a>
+
+          <a href="research.html" class="division-link">
+            <article class="division-card">
+              <span class="division-kicker">03 · Scholarship</span>
+              <h3>Research &amp; Patent</h3>
+              <p>Funded CSRG research on arecanut leaf disease, IoT OTA patent selection, and conference/journal papers.</p>
+              <span class="division-cta">View research →</span>
+            </article>
+          </a>
+
+          <a href="projects.html" class="division-link">
+            <article class="division-card">
+              <span class="division-kicker">04 · Works</span>
+              <h3>Academic Projects</h3>
+              <p>Seven filterable engineering projects across AI &amp; computer vision, PySpark big data, and web/mobile apps.</p>
+              <span class="division-cta">Browse projects →</span>
+            </article>
+          </a>
+
+          <a href="events.html" class="division-link">
+            <article class="division-card">
+              <span class="division-kicker">05 · Coordination</span>
+              <h3>Events Coordinated</h3>
+              <p>Founders Day drone outreach, Design Sync at Aakriti 2026, and Student Enablement Program with photo galleries.</p>
+              <span class="division-cta">View events →</span>
+            </article>
+          </a>
+
+          <a href="talks.html" class="division-link">
+            <article class="division-card">
+              <span class="division-kicker">06 · Speaking</span>
+              <h3>Invited Talks</h3>
+              <p>Technical sessions on Big Data &amp; NoSQL at MIT Kundapura (2026) and Big Data tools at VCET Puttur (2024).</p>
+              <span class="division-cta">View talks →</span>
+            </article>
+          </a>
+
+          <a href="credentials.html" class="division-link">
+            <article class="division-card">
+              <span class="division-kicker">07 · Foundation</span>
+              <h3>Credentials &amp; FDPs</h3>
+              <p>Degrees, 6 FDPs (40 days), NPTEL credit courses, IBM Coursera cybersecurity, and Internshala certifications.</p>
+              <span class="division-cta">View credentials →</span>
+            </article>
+          </a>
+
+          <a href="contact.html" class="division-link">
+            <article class="division-card">
+              <span class="division-kicker">08 · Connect</span>
+              <h3>Contact &amp; Links</h3>
+              <p>Academic and personal emails, phone, LinkedIn profile, and departmental address at CEC Mangaluru.</p>
+              <span class="division-cta">Get in touch →</span>
+            </article>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year">2026</span> Adithya M · Assistant Professor, CSE</p>
+      <p class="footer-note">Canara Engineering College, Mangaluru</p>
+    </div>
+  </footer>
+</body>
+</html>

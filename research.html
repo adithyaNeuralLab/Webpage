@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <script>
+    try {
+      const savedTheme = localStorage.getItem("color-scheme");
+      if (savedTheme === "light" || savedTheme === "dark") {
+        document.querySelector('meta[name="color-scheme"]').content = savedTheme;
+      }
+    } catch {
+      // Ignore storage access errors in restricted contexts.
+    }
+  </script>
+  <title>Research — Adithya M</title>
+  <meta name="description" content="Funded CSRG research, patent framework, and academic publications of Adithya M.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f5c5c'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia, serif' font-size='28' font-weight='700' fill='%23faf8f5'%3EAM%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a href="#page-heading" class="skip-link visually-hidden">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Adithya M, home">
+        <span class="brand-mark" aria-hidden="true">AM</span>
+        <span class="brand-name">Adithya M</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <button
+          class="menu-button"
+          type="button"
+          popovertarget="site-menu"
+          popovertargetaction="toggle"
+          aria-controls="site-menu"
+        >
+          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+          <span>Menu</span>
+        </button>
+
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="experience.html" class="nav-link">Experience</a></li>
+          <li><a href="research.html" class="nav-link" aria-current="page">Research</a></li>
+          <li><a href="projects.html" class="nav-link">Projects</a></li>
+          <li><a href="events.html" class="nav-link">Events</a></li>
+          <li><a href="talks.html" class="nav-link">Talks</a></li>
+          <li><a href="credentials.html" class="nav-link">Credentials</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle color theme">
+          <span class="theme-option theme-option--to-dark">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+            </svg>
+            <span class="visually-hidden">Switch to dark theme</span>
+          </span>
+          <span class="theme-option theme-option--to-light">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+            </svg>
+            <span class="visually-hidden">Switch to light theme</span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero" aria-labelledby="page-heading">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <span>Research</span>
+        </nav>
+        <p class="section-kicker">03 · Scholarship</p>
+        <h1 id="page-heading" tabindex="-1">Research, Patent &amp; Publications</h1>
+        <p class="page-lead">
+          Applied research in agricultural computer vision, IoT over-the-air deployment, blockchain research authentication, and medical imaging.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section--tinted" aria-label="Grants, Patents, and Publications">
+      <div class="container">
+        <div class="research-featured">
+          <article class="feature-box">
+            <div class="feature-top">
+              <span class="badge badge--warm">Funded Research · In Progress</span>
+              <span class="mono-note">CSRG Programme</span>
+            </div>
+            <h2>Arecanut Yellow Leaf Detection Project</h2>
+            <p>Ongoing funded research under the CSRG Programme applying computer vision and deep learning to detect yellow leaf disease in arecanut crops.</p>
+          </article>
+
+          <article class="feature-box">
+            <div class="feature-top">
+              <span class="badge badge--accent">Patent · Selected at College Level</span>
+              <span class="mono-note">Proceeding for Grant</span>
+            </div>
+            <h2>Intelligent Fleet-Level OTA Deployment Framework with Physical IoT-Based TCU Simulation and Adaptive Rollout Control</h2>
+            <p>Selected at the institutional level to advance toward patent grant filing, combining physical IoT telematics simulation with adaptive over-the-air rollout safety.</p>
+          </article>
+        </div>
+
+        <div class="publications-grid">
+          <div class="pub-group">
+            <h2>Papers Under Review</h2>
+            <ul class="pub-list">
+              <li class="pub-item">
+                <span class="pub-status">Under Review</span>
+                <h3>An Integrated Framework for AI-Generated Content Detection, Provenance Verification and Blockchain-Based Research Paper Authentication</h3>
+                <p class="pub-meta">Combines NLP and ML (TF-IDF-SVM, DistilBERT, stylometric analysis) to distinguish human-written from AI-generated text, verifies document metadata and provenance, and applies SHA-256 hashing for blockchain-based tamper detection.</p>
+              </li>
+              <li class="pub-item">
+                <span class="pub-status">Under Review</span>
+                <h3>A Controlled Comparison of Frozen Transfer-Learning Backbones for Three-Class Alzheimer’s Disease Classification from Brain MRI</h3>
+                <p class="pub-meta">Compares frozen ImageNet-pretrained VGG19, EfficientNetB0, and MobileNetV2 backbones with an Optuna-tuned classification head and balanced class weighting across 12,894 brain MRI test images; EfficientNetB0 achieved 95.90% accuracy (weighted F1 0.960).</p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="pub-group">
+            <h2>Published Work &amp; Presentations</h2>
+            <ul class="pub-list">
+              <li class="pub-item">
+                <span class="pub-status pub-status--published">Published</span>
+                <h3><a href="https://assets-eu.researchsquare.com/files/rs-5755373/v1/d5568adf-29b9-4a19-91e0-ec8341efcb66.pdf" target="_blank" rel="noopener noreferrer">Advancing Arecanut Quality Grading: A Comparative Analysis of YOLO Models with Hyperparameter Optimization</a></h3>
+                <p class="pub-meta">Evaluates YOLOv8 and YOLOv11 (nano, small, medium) on 2,000 high-resolution arecanut images across four quality ratings with grid-search tuning and augmentation; YOLOv8 nano achieved 98.25% accuracy (0.98 precision/recall, 220.19 ms/image).</p>
+              </li>
+              <li class="pub-item">
+                <span class="pub-status pub-status--published">Published</span>
+                <h3>Decoding Gender: A Machine Learning Approach for Classifying Indian Names with Advanced Feature Extraction</h3>
+                <p class="pub-meta">Built a culturally diverse dataset of 31.3 lakh Indian names and evaluated 12 ML/DL models (prioritizing CNN, LSTM, GRU, XGBoost); CNN achieved the highest accuracy (96%) and fastest prediction time (5.61s).</p>
+              </li>
+              <li class="pub-item">
+                <span class="pub-status pub-status--published">Published</span>
+                <h3>ChemSol AI: A Deep Learning Approach to Predict Molecular Solubility</h3>
+                <p class="pub-meta">Compares six predictive models (Random Forest, XGBoost, Gradient Boosting, ChemBERTa, Graph Transformer, GAT) for molecular solubility; Graph Transformer led regression (MAE 1.40, R² 0.69) and ChemBERTa achieved 80.6% classification accuracy.</p>
+              </li>
+              <li class="pub-item">
+                <span class="pub-status pub-status--published">Jnanasangama 2023</span>
+                <h3>Breast Cancer Prediction using Machine Learning</h3>
+                <p class="pub-meta">Evaluates Logistic Regression, K-NN, SVM, Random Forest, and Decision Tree on the UCI Breast Cancer dataset (569 instances, 31 attributes) to classify benign vs. malignant tumors. Published at Jnanasangama 2023; also presented at EMBERS’23 (PA College) and TECH PRESENTA-23 (Canara Engineering College).</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year">2026</span> Adithya M · Assistant Professor, CSE</p>
+      <p class="footer-note">Canara Engineering College, Mangaluru</p>
+    </div>
+  </footer>
+</body>
+</html>

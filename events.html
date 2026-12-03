@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <script>
+    try {
+      const savedTheme = localStorage.getItem("color-scheme");
+      if (savedTheme === "light" || savedTheme === "dark") {
+        document.querySelector('meta[name="color-scheme"]').content = savedTheme;
+      }
+    } catch {
+      // Ignore storage access errors in restricted contexts.
+    }
+  </script>
+  <title>Events Coordinated — Adithya M</title>
+  <meta name="description" content="Events coordinated by Adithya M at Canara Engineering College, including Founders Day Drone Outreach, Design Sync (Aakriti 2026), and Student Enablement Program (SEP).">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f5c5c'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia, serif' font-size='28' font-weight='700' fill='%23faf8f5'%3EAM%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a href="#page-heading" class="skip-link visually-hidden">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Adithya M, home">
+        <span class="brand-mark" aria-hidden="true">AM</span>
+        <span class="brand-name">Adithya M</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <button
+          class="menu-button"
+          type="button"
+          popovertarget="site-menu"
+          popovertargetaction="toggle"
+          aria-controls="site-menu"
+        >
+          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+          <span>Menu</span>
+        </button>
+
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="experience.html" class="nav-link">Experience</a></li>
+          <li><a href="research.html" class="nav-link">Research</a></li>
+          <li><a href="projects.html" class="nav-link">Projects</a></li>
+          <li><a href="events.html" class="nav-link" aria-current="page">Events</a></li>
+          <li><a href="talks.html" class="nav-link">Talks</a></li>
+          <li><a href="credentials.html" class="nav-link">Credentials</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle color theme">
+          <span class="theme-option theme-option--to-dark">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+            </svg>
+            <span class="visually-hidden">Switch to dark theme</span>
+          </span>
+          <span class="theme-option theme-option--to-light">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+            </svg>
+            <span class="visually-hidden">Switch to light theme</span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero" aria-labelledby="page-heading">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <span>Events</span>
+        </nav>
+        <p class="section-kicker">05 · Coordination</p>
+        <h1 id="page-heading" tabindex="-1">Events Coordinated</h1>
+        <p class="page-lead">
+          Campus outreach initiatives, technical competitions, and student skill-building programmes coordinated at Canara Engineering College, Mangaluru.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section--tinted" aria-label="Coordinated Events List">
+      <div class="container">
+        <div class="showcase-stack">
+          <article class="showcase-card">
+            <header class="showcase-header">
+              <div class="showcase-meta">
+                <span class="badge badge--accent">Event Coordinated</span>
+                <span class="timeline-date">19 November 2026</span>
+                <span class="mono-note">Canara Engineering College · Ammunje, Karnataka</span>
+              </div>
+              <h2>Founders Day — Drone Technology Outreach &amp; Live Demonstration</h2>
+            </header>
+            <p class="showcase-desc">
+              Coordinated an interactive Founders Day outreach and drone technology session for visiting school students, introducing types of drones and real-world engineering applications through visual handouts, live flight piloting, aerial capture, and student volunteer mentoring.
+            </p>
+            <ul class="photo-grid" aria-label="Founders Day event photos">
+              <li>
+                <button
+                  type="button"
+                  class="photo-trigger"
+                  data-lightbox-group="founders-day"
+                  data-index="0"
+                  data-full="Photos/Founders%20Day/DJI_0680.JPG"
+                  data-caption="Aerial drone view of visiting school students, student volunteers, and faculty during Founders Day outreach (19 Nov 2026)."
+                >
+                  <img
+                    src="assets/founders-day-aerial.jpg"
+                    alt="Aerial drone photograph of school students, student volunteers, and faculty standing together outside Canara Engineering College during Founders Day"
+                    width="1280"
+                    height="720"
+                    loading="lazy"
+                    decoding="async"
+                  >
+                  <span class="photo-caption">Aerial drone capture</span>
+                </button>
+              </li>
+              <li>
+                <button
+                  type="button"
+                  class="photo-trigger"
+                  data-lightbox-group="founders-day"
+                  data-index="1"
+                  data-full="Photos/Founders%20Day/WhatsApp%20Image%202026-11-20.jpeg"
+                  data-caption="Explaining drone hardware, propellers, and onboard sensors to visiting school students."
+                >
+                  <img
+                    src="Photos/Founders%20Day/WhatsApp%20Image%202026-11-20.jpeg"
+                    alt="Adithya M demonstrating a small quadcopter drone to a group of visiting school students in uniform"
+                    width="1280"
+                    height="720"
+                    loading="lazy"
+                    decoding="async"
+                  >
+                  <span class="photo-caption">Drone hardware briefing</span>
+                </button>
+              </li>
+              <li>
+                <button
+                  type="button"
+                  class="photo-trigger"
+                  data-lightbox-group="founders-day"
+                  data-index="2"
+                  data-full="Photos/Founders%20Day/WhatsApp%20Image%202026-11-20%20at%2009.38.37%20(1).jpeg"
+                  data-caption="Interactive discussion with students holding informational sheets on types of drones and their applications."
+                >
+                  <img
+                    src="Photos/Founders%20Day/WhatsApp%20Image%202026-11-20%20at%2009.38.37%20(1).jpeg"
+                    alt="Adithya M engaging with school students holding handouts on types of drones and their applications"
+                    width="1280"
+                    height="720"
+                    loading="lazy"
+                    decoding="async"
+                  >
+                  <span class="photo-caption">Interactive student Q&amp;A</span>
+                </button>
+              </li>
+              <li>
+                <button
+                  type="button"
+                  class="photo-trigger"
+                  data-lightbox-group="founders-day"
+                  data-index="3"
+                  data-full="Photos/Founders%20Day/WhatsApp%20Image%202026-11-20%20at%2009.38.37.jpeg"
+                  data-caption="Live outdoor drone flight demonstration piloted in front of the visiting student cohort."
+                >
+                  <img
+                    src="Photos/Founders%20Day/WhatsApp%20Image%202026-11-20%20at%2009.38.37.jpeg"
+                    alt="Adithya M holding the remote controller as a drone hovers overhead while school students cheer"
+                    width="1280"
+                    height="720"
+                    loading="lazy"
+                    decoding="async"
+                  >
+                  <span class="photo-caption">Live flight demonstration</span>
+                </button>
+              </li>
+              <li>
+                <button
+                  type="button"
+                  class="photo-trigger"
+                  data-lightbox-group="founders-day"
+                  data-index="4"
+                  data-full="Photos/Founders%20Day/WhatsApp%20Image%202026-11-20%20at%2009.38.39.jpeg"
+                  data-caption="Group photograph with visiting school students, faculty, and student volunteers holding drones."
+                >
+                  <img
+                    src="Photos/Founders%20Day/WhatsApp%20Image%202026-11-20%20at%2009.38.39.jpeg"
+                    alt="Group photo of school students with outreach kits alongside faculty and student volunteers holding drones"
+                    width="1280"
+                    height="960"
+                    loading="lazy"
+                    decoding="async"
+                  >
+                  <span class="photo-caption">Cohort &amp; volunteer group photo</span>
+                </button>
+              </li>
+            </ul>
+            <footer class="showcase-footer">
+              <ul class="tech-list" aria-label="Event highlights">
+                <li>Drone Live Demo</li>
+                <li>School Student Outreach</li>
+                <li>Aerial Photography</li>
+                <li>Volunteer Mentoring</li>
+              </ul>
+            </footer>
+          </article>
+
+          <article class="showcase-card">
+            <header class="showcase-header">
+              <div class="showcase-meta">
+                <span class="badge badge--accent">Event Coordinated</span>
+                <span class="timeline-date">Aakriti 2026</span>
+                <span class="mono-note">Canara Engineering College, Mangaluru</span>
+              </div>
+              <h2>Design Sync — Web Designing Competition (Aakriti 2026)</h2>
+            </header>
+            <p class="showcase-desc">
+              Coordinated <strong>Design Sync</strong> during Aakriti 2026 at Canara Engineering College—a front-end web designing competition where participants built responsive layouts from scratch without internet assistance, testing fundamental HTML/CSS mastery and creative problem-solving alongside student coordinators Manel, Om Nayak, and Akriti S. Shetty.
+            </p>
+            <ul class="photo-grid" aria-label="Design Sync event photos">
+              <li>
+                <button
+                  type="button"
+                  class="photo-trigger"
+                  data-lightbox-group="design-sync"
+                  data-index="0"
+                  data-full="Photos/Design%20Sync/1794188968589.jpeg"
+                  data-caption="Design Sync — Web Designing event banner for CEC Aakriti 2026 at Canara Engineering College."
+                >
+                  <img
+                    src="Photos/Design%20Sync/1794188968589.jpeg"
+                    alt="Promotional banner for Design Sync Web Designing event at Canara Engineering College Aakriti 2026"
+                    width="1080"
+                    height="958"
+                    loading="lazy"
+                    decoding="async"
+                  >
+                  <span class="photo-caption">Aakriti 2026 — Design Sync banner</span>
+                </button>
+              </li>
+            </ul>
+            <footer class="showcase-footer">
+              <ul class="tech-list" aria-label="Event highlights">
+                <li>Aakriti 2026</li>
+                <li>Web Designing</li>
+                <li>Offline Scratch Build</li>
+                <li>Student Coordination</li>
+              </ul>
+            </footer>
+          </article>
+
+          <article class="showcase-card">
+            <header class="showcase-header">
+              <div class="showcase-meta">
+                <span class="badge badge--accent">Programme Coordinated</span>
+                <span class="timeline-date">26 November 2025 · 2:00 PM</span>
+                <span class="mono-note">LH-101, LH-103, LH-104 · Dept. of CSE &amp; Coding Club</span>
+              </div>
+              <h2>Student Enablement Program (SEP) — Problem Solving Bootcamp Series-5</h2>
+            </header>
+            <p class="showcase-desc">
+              Coordinated the Student Enablement Program (SEP) organized by the Department of Computer Science and Engineering in association with the Coding Club for 3rd-semester students, helping learners strengthen modular programming and structured problem-solving skills beyond the classroom (with resource faculty Mr. Kishor S., Mr. Ajay S. Shet, and Ms. Bhavana D.).
+            </p>
+            <ul class="photo-grid" aria-label="Student Enablement Program photos">
+              <li>
+                <button
+                  type="button"
+                  class="photo-trigger"
+                  data-lightbox-group="sep-bootcamp"
+                  data-index="0"
+                  data-full="Photos/SEP/1794132493481.jpeg"
+                  data-caption="Student Enablement Program (SEP): Problem Solving Bootcamp Series-5 sessions and event poster for 3rd-semester students (26 Nov 2025)."
+                >
+                  <img
+                    src="Photos/SEP/1794132493481.jpeg"
+                    alt="Collage of classroom sessions and event poster for Student Enablement Program Problem Solving Bootcamp Series-5 at Canara Engineering College"
+                    width="1280"
+                    height="1280"
+                    loading="lazy"
+                    decoding="async"
+                  >
+                  <span class="photo-caption">SEP Bootcamp sessions &amp; poster</span>
+                </button>
+              </li>
+            </ul>
+            <footer class="showcase-footer">
+              <ul class="tech-list" aria-label="Event highlights">
+                <li>Coding Club</li>
+                <li>Problem Solving Bootcamp</li>
+                <li>3rd Semester Cohort</li>
+                <li>Modular Programming</li>
+              </ul>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year">2026</span> Adithya M · Assistant Professor, CSE</p>
+      <p class="footer-note">Canara Engineering College, Mangaluru</p>
+    </div>
+  </footer>
+
+  <dialog id="photo-lightbox" class="lightbox-dialog" closedby="any" aria-labelledby="lightbox-title">
+    <div class="lightbox-shell">
+      <header class="lightbox-header">
+        <div class="lightbox-heading">
+          <p id="lightbox-counter" class="mono-note"></p>
+          <h1 id="lightbox-title" class="lightbox-title">Photo Preview</h1>
+        </div>
+        <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close photo viewer" autofocus>
+          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 6 6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </header>
+      <figure class="lightbox-figure">
+        <img id="lightbox-image" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="" decoding="async">
+        <figcaption id="lightbox-caption" class="lightbox-caption"></figcaption>
+      </figure>
+      <footer class="lightbox-footer">
+        <button type="button" class="button button--secondary lightbox-nav" id="lightbox-prev">Previous</button>
+        <button type="button" class="button button--secondary lightbox-nav" id="lightbox-next">Next</button>
+      </footer>
+    </div>
+  </dialog>
+</body>
+</html>

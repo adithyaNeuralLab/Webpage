@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <script>
+    try {
+      const savedTheme = localStorage.getItem("color-scheme");
+      if (savedTheme === "light" || savedTheme === "dark") {
+        document.querySelector('meta[name="color-scheme"]').content = savedTheme;
+      }
+    } catch {
+      // Ignore storage access errors in restricted contexts.
+    }
+  </script>
+  <title>Invited Talks — Adithya M</title>
+  <meta name="description" content="Invited technical talks and guest workshops delivered by Adithya M at MIT Kundapura and VCET Puttur, with event photos.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f5c5c'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia, serif' font-size='28' font-weight='700' fill='%23faf8f5'%3EAM%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a href="#page-heading" class="skip-link visually-hidden">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Adithya M, home">
+        <span class="brand-mark" aria-hidden="true">AM</span>
+        <span class="brand-name">Adithya M</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <button
+          class="menu-button"
+          type="button"
+          popovertarget="site-menu"
+          popovertargetaction="toggle"
+          aria-controls="site-menu"
+        >
+          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+          <span>Menu</span>
+        </button>
+
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="experience.html" class="nav-link">Experience</a></li>
+          <li><a href="research.html" class="nav-link">Research</a></li>
+          <li><a href="projects.html" class="nav-link">Projects</a></li>
+          <li><a href="events.html" class="nav-link">Events</a></li>
+          <li><a href="talks.html" class="nav-link" aria-current="page">Talks</a></li>
+          <li><a href="credentials.html" class="nav-link">Credentials</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle color theme">
+          <span class="theme-option theme-option--to-dark">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+            </svg>
+            <span class="visually-hidden">Switch to dark theme</span>
+          </span>
+          <span class="theme-option theme-option--to-light">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+            </svg>
+            <span class="visually-hidden">Switch to light theme</span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero" aria-labelledby="page-heading">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <span>Talks</span>
+        </nav>
+        <p class="section-kicker">06 · Speaking</p>
+        <h1 id="page-heading" tabindex="-1">Invited Talks &amp; Guest Sessions</h1>
+        <p class="page-lead">
+          Technical lectures, hands-on workshops, and guest sessions delivered at partner institutions on Big Data technologies, NoSQL databases, and distributed analytics.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section--tinted" aria-label="Invited Talks Gallery">
+      <div class="container">
+        <div class="showcase-stack">
+          <article class="showcase-card">
+            <header class="showcase-header">
+              <div class="showcase-meta">
+                <span class="badge badge--warm">Invited Technical Talk</span>
+                <span class="timeline-date">17 November 2026 · 11:00 AM</span>
+                <span class="mono-note">LH004, PG Block · Moodlakatte Institute of Technology, Kundapura</span>
+              </div>
+              <h2>Overview of Big Data Technologies and NoSQL Databases</h2>
+            </header>
+            <p class="showcase-desc">
+              Delivered an invited technical talk organized by the Department of Computer Applications at Moodlakatte Institute of Technology (MITK), Kundapura, covering big data architectures, distributed processing ecosystems, and NoSQL database design with live terminal demonstrations.
+            </p>
+            <ul class="photo-grid" aria-label="MIT Kundapura invited talk photos">
+              <li>
+                <button
+                  type="button"
+                  class="photo-trigger photo-trigger--poster"
+                  data-lightbox-group="talk-mitk"
+                  data-index="0"
+                  data-full="Photos/Talk-17-11-26/WhatsApp%20Image%202026-11-17%20at%2010.44.43.jpeg"
+                  data-caption="Official event poster for the Technical Talk on Overview of Big Data Technologies and NoSQL Databases at MIT Kundapura (17 Nov 2026)."
+                >
+                  <img
+                    src="Photos/Talk-17-11-26/WhatsApp%20Image%202026-11-17%20at%2010.44.43.jpeg"
+                    alt="Event poster announcing the technical talk on Overview of Big Data Technologies and NoSQL Databases by Prof. Adithya M. at Moodlakatte Institute of Technology, Kundapura"
+                    width="1135"
+                    height="1600"
+                    loading="lazy"
+                    decoding="async"
+                  >
+                  <span class="photo-caption">Official event poster</span>
+                </button>
+              </li>
+              <li>
+                <button
+                  type="button"
+                  class="photo-trigger"
+                  data-lightbox-group="talk-mitk"
+                  data-index="1"
+                  data-full="Photos/Talk-17-11-26/WhatsApp%20Image%202026-11-20%20at%2010.26.13%20(1).jpeg"
+                  data-caption="On-stage welcome and introduction by the Department of Computer Applications faculty at MIT Kundapura."
+                >
+                  <img
+                    src="Photos/Talk-17-11-26/WhatsApp%20Image%202026-11-20%20at%2010.26.13%20(1).jpeg"
+                    alt="Faculty introducing Prof. Adithya M on stage with the technical talk poster displayed on the smart board"
+                    width="640"
+                    height="480"
+                    loading="lazy"
+                    decoding="async"
+                  >
+                  <span class="photo-caption">Inaugural introduction</span>
+                </button>
+              </li>
+              <li>
+                <button
+                  type="button"
+                  class="photo-trigger"
+                  data-lightbox-group="talk-mitk"
+                  data-index="2"
+                  data-full="Photos/Talk-17-11-26/WhatsApp%20Image%202026-11-20%20at%2010.26.13.jpeg"
+                  data-caption="Formal welcome and felicitation on stage prior to the technical session at MITK."
+                >
+                  <img
+                    src="Photos/Talk-17-11-26/WhatsApp%20Image%202026-11-20%20at%2010.26.13.jpeg"
+                    alt="Prof. Adithya M receiving a rose welcome token on stage at Moodlakatte Institute of Technology"
+                    width="640"
+                    height="480"
+                    loading="lazy"
+                    decoding="async"
+                  >
+                  <span class="photo-caption">Speaker felicitation</span>
+                </button>
+              </li>
+              <li>
+                <button
+                  type="button"
+                  class="photo-trigger"
+                  data-lightbox-group="talk-mitk"
+                  data-index="3"
+                  data-full="Photos/Talk-17-11-26/WhatsApp%20Image%202026-11-20%20at%2010.26.14.jpeg"
+                  data-caption="Addressing students on Big Data fundamentals and NoSQL data models."
+                >
+                  <img
+                    src="Photos/Talk-17-11-26/WhatsApp%20Image%202026-11-20%20at%2010.26.14.jpeg"
+                    alt="Adithya M presenting Big Data concepts to seated students with presentation slides behind him"
+                    width="640"
+                    height="480"
+                    loading="lazy"
+                    decoding="async"
+                  >
+                  <span class="photo-caption">Technical lecture session</span>
+                </button>
+              </li>
+              <li>
+                <button
+                  type="button"
+                  class="photo-trigger"
+                  data-lightbox-group="talk-mitk"
+                  data-index="4"
+                  data-full="Photos/Talk-17-11-26/WhatsApp%20Image%202026-11-20%20at%2010.26.13%20(2).jpeg"
+                  data-caption="Live command-line walkthrough demonstrating Big Data and database tooling."
+                >
+                  <img
+                    src="Photos/Talk-17-11-26/WhatsApp%20Image%202026-11-20%20at%2010.26.13%20(2).jpeg"
+                    alt="Adithya M demonstrating live terminal commands on the smart screen to students"
+                    width="640"
+                    height="480"
+                    loading="lazy"
+                    decoding="async"
+                  >
+                  <span class="photo-caption">Hands-on CLI walkthrough</span>
+                </button>
+              </li>
+            </ul>
+            <footer class="showcase-footer">
+              <ul class="tech-list" aria-label="Topics covered">
+                <li>Big Data Technologies</li>
+                <li>NoSQL Databases</li>
+                <li>Distributed Storage</li>
+                <li>Live CLI Demo</li>
+              </ul>
+            </footer>
+          </article>
+
+          <article class="showcase-card">
+            <header class="showcase-header">
+              <div class="showcase-meta">
+                <span class="badge badge--accent">One-Day Workshop · Resource Person</span>
+                <span class="timeline-date">13 June 2024 · 9:30 AM</span>
+                <span class="mono-note">MCA LAB1, Sudarshana Building · VCET, Puttur</span>
+              </div>
+              <h2>Big Data Analytic Tools — Hadoop, Hive, Pig &amp; Spark</h2>
+            </header>
+            <p class="showcase-desc">
+              Served as an invited alumni resource person (alongside Mr. Dhanush Ghate D.) for a one-day hands-on workshop organized by the Department of CSE (Data Science) in coordination with the Association of Data Science Students (ADSS) at Vivekananda College of Engineering &amp; Technology (VCET), Puttur, covering Apache Hadoop, Hive, Pig, and Spark with live lab execution.
+            </p>
+            <ul class="photo-grid" aria-label="VCET Puttur workshop photos">
+              <li>
+                <button
+                  type="button"
+                  class="photo-trigger photo-trigger--poster"
+                  data-lightbox-group="talk-vcet"
+                  data-index="0"
+                  data-full="Photos/Talk-13-06-24/WhatsApp%20Image%202026-12-01%20at%2021.02.52.jpeg"
+                  data-caption="Official workshop poster: One-Day Workshop on Big Data Analytic Tools at VCET Puttur, MCA Lab 1 (13 June 2024)."
+                >
+                  <img
+                    src="Photos/Talk-13-06-24/WhatsApp%20Image%202026-12-01%20at%2021.02.52.jpeg"
+                    alt="Official poster for the one-day workshop on Big Data Analytic Tools at Vivekananda College of Engineering and Technology, Puttur"
+                    width="1200"
+                    height="1500"
+                    loading="lazy"
+                    decoding="async"
+                  >
+                  <span class="photo-caption">Workshop poster</span>
+                </button>
+              </li>
+              <li>
+                <button
+                  type="button"
+                  class="photo-trigger"
+                  data-lightbox-group="talk-vcet"
+                  data-index="1"
+                  data-full="Photos/Talk-13-06-24/WhatsApp%20Image%202026-12-01%20at%2021.02.53.jpeg"
+                  data-caption="Resource persons Adithya M. and Dhanush Ghate D. on the dais with VCET Data Science faculty."
+                >
+                  <img
+                    src="assets/talk-vcet-dais.jpg"
+                    alt="Adithya M and Dhanush Ghate D seated with faculty on the dais prior to the VCET workshop"
+                    width="1280"
+                    height="720"
+                    loading="lazy"
+                    decoding="async"
+                  >
+                  <span class="photo-caption">Resource persons on dais</span>
+                </button>
+              </li>
+              <li>
+                <button
+                  type="button"
+                  class="photo-trigger"
+                  data-lightbox-group="talk-vcet"
+                  data-index="2"
+                  data-full="Photos/Talk-13-06-24/WhatsApp%20Image%202026-12-01%20at%2021.02.53%20(1).jpeg"
+                  data-caption="Students participating in the morning hands-on workshop at MCA Lab 1, VCET Puttur."
+                >
+                  <img
+                    src="assets/talk-vcet-lab.jpg"
+                    alt="Data Science students seated at computer terminals in MCA Lab 1 during the VCET workshop"
+                    width="1280"
+                    height="960"
+                    loading="lazy"
+                    decoding="async"
+                  >
+                  <span class="photo-caption">Lab participants</span>
+                </button>
+              </li>
+              <li>
+                <button
+                  type="button"
+                  class="photo-trigger"
+                  data-lightbox-group="talk-vcet"
+                  data-index="3"
+                  data-full="Photos/Talk-13-06-24/WhatsApp%20Image%202026-12-01%20at%2021.02.53%20(2).jpeg"
+                  data-caption="Walking through Hadoop distributed architecture on the whiteboard alongside live terminal commands."
+                >
+                  <img
+                    src="assets/talk-vcet-session.jpg"
+                    alt="Adithya M illustrating Hadoop architecture on the whiteboard while students work in Linux terminals"
+                    width="1280"
+                    height="960"
+                    loading="lazy"
+                    decoding="async"
+                  >
+                  <span class="photo-caption">Whiteboard &amp; live terminal session</span>
+                </button>
+              </li>
+            </ul>
+            <footer class="showcase-footer">
+              <ul class="tech-list" aria-label="Topics covered">
+                <li>Apache Hadoop</li>
+                <li>Apache Hive</li>
+                <li>Apache Pig</li>
+                <li>Apache Spark</li>
+              </ul>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year">2026</span> Adithya M · Assistant Professor, CSE</p>
+      <p class="footer-note">Canara Engineering College, Mangaluru</p>
+    </div>
+  </footer>
+
+  <dialog id="photo-lightbox" class="lightbox-dialog" closedby="any" aria-labelledby="lightbox-title">
+    <div class="lightbox-shell">
+      <header class="lightbox-header">
+        <div class="lightbox-heading">
+          <p id="lightbox-counter" class="mono-note"></p>
+          <h1 id="lightbox-title" class="lightbox-title">Photo Preview</h1>
+        </div>
+        <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close photo viewer" autofocus>
+          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 6 6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </header>
+      <figure class="lightbox-figure">
+        <img id="lightbox-image" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="" decoding="async">
+        <figcaption id="lightbox-caption" class="lightbox-caption"></figcaption>
+      </figure>
+      <footer class="lightbox-footer">
+        <button type="button" class="button button--secondary lightbox-nav" id="lightbox-prev">Previous</button>
+        <button type="button" class="button button--secondary lightbox-nav" id="lightbox-next">Next</button>
+      </footer>
+    </div>
+  </dialog>
+</body>
+</html>
