@@ -16,8 +16,8 @@
       // Ignore storage access errors in restricted contexts.
     }
   </script>
-  <title>Projects — Adithya M</title>
-  <meta name="description" content="Selected academic and engineering projects by Adithya M across AI, computer vision, PySpark big data, and mobile/web development.">
+  <title>Projects &amp; Open Source — Adithya M</title>
+  <meta name="description" content="Open-source Python packages on PyPI and academic/full-stack engineering projects by Adithya M across AI, computer vision, PySpark big data, and modern web/mobile systems.">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f5c5c'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia, serif' font-size='28' font-weight='700' fill='%23faf8f5'%3EAM%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -90,34 +90,347 @@
           <span aria-hidden="true">/</span>
           <span>Projects</span>
         </nav>
-        <p class="section-kicker">04 · Works</p>
-        <h1 id="page-heading" tabindex="-1">Selected Academic Projects</h1>
+        <p class="section-kicker">04 · Works &amp; Open Source</p>
+        <h1 id="page-heading" tabindex="-1">Projects &amp; Open Source</h1>
         <p class="page-lead">
-          Engineering and applied machine learning projects built across computer vision, distributed analytics, healthcare prediction, and mobile/web systems.
+          Six open-source Python packages published on PyPI alongside 14 academic, AI/ML, big data, and full-stack software engineering projects maintained on GitHub.
         </p>
+        <div class="section-actions">
+          <a href="#open-source" class="button button--primary">Open Source Packages (6)</a>
+          <a href="#projects-catalog" class="button button--secondary">Projects Catalog (14)</a>
+          <a href="https://github.com/adithyaNeuralLab" target="_blank" rel="noopener noreferrer" class="button button--ghost">GitHub Profile ↗</a>
+        </div>
       </div>
     </section>
 
-    <section class="section section--tinted" aria-label="Projects Catalog">
+    <section id="open-source" class="section section--tinted" aria-labelledby="opensource-heading">
       <div class="container">
         <div class="section-header section-header--split">
-          <h2>Filter by Domain</h2>
+          <div>
+            <p class="section-kicker">PyPI · adithyam_Pypi · MIT Licensed</p>
+            <h2 id="opensource-heading">Contribution to Open Source Community</h2>
+            <p class="page-lead">
+              Open-source Python tools and CLI frameworks built for offline software testing, research paper preparation, ML reproducibility, dependency &amp; SBOM security, dataset reliability, and institutional academic automation.
+            </p>
+          </div>
+          <div class="section-actions">
+            <a href="https://pypi.org/user/adithyam_Pypi/" target="_blank" rel="noopener noreferrer" class="button button--secondary">PyPI Profile ↗</a>
+            <a href="https://github.com/adithyaNeuralLab" target="_blank" rel="noopener noreferrer" class="button button--secondary">GitHub Repos ↗</a>
+          </div>
+        </div>
+
+        <div class="oss-grid">
+          <article class="oss-card">
+            <div class="oss-top">
+              <span class="badge badge--accent">PyPI · v0.2.1</span>
+              <span class="mono-note">MIT · Python ≥ 3.9 · Zero-Dep</span>
+            </div>
+            <div class="oss-title-row">
+              <h3>TestPilot (<code>testpilot-offline</code>)</h3>
+              <p class="oss-cli">CLI: <code>testpilot</code> · Web Studio: <code>testpilot ui</code></p>
+            </div>
+            <p class="oss-desc">100% offline automated Python test generator with AI-free symbolic execution, pure-Python constraint solving, parameterized/mock test generation, line/branch/MC-DC coverage via <code>sys.settrace</code>, AST mutation testing, seeded fuzzing, property-based testing, flaky test detection, and SARIF/JUnit/LCOV/HTML reports.</p>
+            <div class="oss-install">
+              <code>pip install testpilot-offline</code>
+              <button type="button" class="copy-btn" data-copy="pip install testpilot-offline" aria-label="Copy pip install testpilot-offline">Copy</button>
+            </div>
+            <ul class="tech-list" aria-label="Package capabilities">
+              <li>Symbolic Execution</li>
+              <li>AST Mutation &amp; Fuzzing</li>
+              <li>MC/DC Coverage</li>
+              <li>SARIF / LCOV</li>
+            </ul>
+            <footer class="card-actions">
+              <a href="https://pypi.org/project/testpilot-offline/" target="_blank" rel="noopener noreferrer" class="card-link-btn card-link-btn--primary">PyPI Package ↗</a>
+              <a href="https://github.com/adithyaNeuralLab/TestPilot" target="_blank" rel="noopener noreferrer" class="card-link-btn">GitHub Repo ↗</a>
+            </footer>
+          </article>
+
+          <article class="oss-card">
+            <div class="oss-top">
+              <span class="badge badge--accent">PyPI · v0.2.1</span>
+              <span class="mono-note">MIT · Python ≥ 3.10 · Zero-Dep</span>
+            </div>
+            <div class="oss-title-row">
+              <h3>PaperFlow (<code>paperflow-automator</code>)</h3>
+              <p class="oss-cli">CLI: <code>paperflow</code> · Dashboard: <code>paperflow serve</code></p>
+            </div>
+            <p class="oss-desc">Zero-dependency Research Paper Preparation Automator for organizing PDFs, extracting metadata (+ Tesseract OCR), parsing BibTeX/RIS/CSL-JSON, deduplicating references, generating 13+ citation styles, querying Semantic Scholar/Crossref/OpenAlex/arXiv/PubMed, running TF-IDF RAG Q&amp;A, PRISMA 2020 SLR diagrams, and Overleaf export.</p>
+            <div class="oss-install">
+              <code>pip install paperflow-automator</code>
+              <button type="button" class="copy-btn" data-copy="pip install paperflow-automator" aria-label="Copy pip install paperflow-automator">Copy</button>
+            </div>
+            <ul class="tech-list" aria-label="Package capabilities">
+              <li>PRISMA 2020 SLR</li>
+              <li>BibTeX &amp; DOI Audit</li>
+              <li>Citation PageRank</li>
+              <li>Overleaf Export</li>
+            </ul>
+            <footer class="card-actions">
+              <a href="https://pypi.org/project/paperflow-automator/" target="_blank" rel="noopener noreferrer" class="card-link-btn card-link-btn--primary">PyPI Package ↗</a>
+              <a href="https://github.com/adithyaNeuralLab/PaperFlow-Research-Paper-Preparation-Automator" target="_blank" rel="noopener noreferrer" class="card-link-btn">GitHub Repo ↗</a>
+            </footer>
+          </article>
+
+          <article class="oss-card">
+            <div class="oss-top">
+              <span class="badge badge--accent">PyPI · v0.2.0</span>
+              <span class="mono-note">MIT · Python ≥ 3.9</span>
+            </div>
+            <div class="oss-title-row">
+              <h3>MLRepro (<code>mlrepro</code>)</h3>
+              <p class="oss-cli">CLI: <code>mlrepro</code> · Dashboard: <code>mlrepro serve</code></p>
+            </div>
+            <p class="oss-desc">Automated ML reproducibility engine that tracks SHA-256 dataset versions, seeds, hyperparameters, Git state, and GPU telemetry; verifies reruns via <code>RerunEngine</code>; performs PSI/KS drift and data leakage checks; computes 0–100 reproducibility scores; exports Docker/Conda/venv environments; and integrates with PyTorch, Transformers, scikit-learn, XGBoost, MLflow, and Optuna.</p>
+            <div class="oss-install">
+              <code>pip install mlrepro</code>
+              <button type="button" class="copy-btn" data-copy="pip install mlrepro" aria-label="Copy pip install mlrepro">Copy</button>
+            </div>
+            <ul class="tech-list" aria-label="Package capabilities">
+              <li>Repro Scoring</li>
+              <li>Drift &amp; Leakage</li>
+              <li>PyTorch / sklearn / W&amp;B</li>
+              <li>Docker / Conda</li>
+            </ul>
+            <footer class="card-actions">
+              <a href="https://pypi.org/project/mlrepro/" target="_blank" rel="noopener noreferrer" class="card-link-btn card-link-btn--primary">PyPI Package ↗</a>
+              <a href="https://github.com/adithyaNeuralLab/MLRepro-Machine-Learning-Reproducibility-Automator-" target="_blank" rel="noopener noreferrer" class="card-link-btn">GitHub Repo ↗</a>
+            </footer>
+          </article>
+
+          <article class="oss-card">
+            <div class="oss-top">
+              <span class="badge badge--accent">PyPI · v1.0.0</span>
+              <span class="mono-note">MIT · Python ≥ 3.10</span>
+            </div>
+            <div class="oss-title-row">
+              <h3>DependencyImpact</h3>
+              <p class="oss-cli">CLI: <code>dependency-impact</code> / <code>depimpact</code></p>
+            </div>
+            <p class="oss-desc">Automated dependency change, vulnerability, and migration analyzer that diffs breaking API signatures, traces affected functions via AST call-graph analysis, audits CVEs and typosquatting against OSV.dev &amp; GitHub Advisories, exports CycloneDX 1.5 &amp; SPDX 2.3 SBOMs, simulates upgrades in sandboxed venvs, and generates unified-diff migration patches across Python, JS/TS, Java, Rust, Go, and .NET.</p>
+            <div class="oss-install">
+              <code>pip install DependencyImpact</code>
+              <button type="button" class="copy-btn" data-copy="pip install DependencyImpact" aria-label="Copy pip install DependencyImpact">Copy</button>
+            </div>
+            <ul class="tech-list" aria-label="Package capabilities">
+              <li>AST Call Graph</li>
+              <li>OSV.dev CVE Scan</li>
+              <li>CycloneDX / SPDX SBOM</li>
+              <li>Migration Diffs</li>
+            </ul>
+            <footer class="card-actions">
+              <a href="https://pypi.org/project/DependencyImpact/" target="_blank" rel="noopener noreferrer" class="card-link-btn card-link-btn--primary">PyPI Package ↗</a>
+              <a href="https://github.com/adithyaNeuralLab/DependencyImpact" target="_blank" rel="noopener noreferrer" class="card-link-btn">GitHub Repo ↗</a>
+            </footer>
+          </article>
+
+          <article class="oss-card">
+            <div class="oss-top">
+              <span class="badge badge--accent">PyPI · v1.0.1</span>
+              <span class="mono-note">MIT · Python ≥ 3.10 · Zero-Dep</span>
+            </div>
+            <div class="oss-title-row">
+              <h3>AcademicSync</h3>
+              <p class="oss-cli">CLI: <code>academicsync</code> · Web App: <code>academicsync serve</code></p>
+            </div>
+            <p class="oss-desc">Institutional academic activity automation package paired with a React + SQLite dashboard for conflict-free timetabling, leave substitution, lesson plans, OBE CO–PO/PSO attainment, VTU Three-Gate result processing, NBA SAR / NAAC SSR accreditation scoring, automated department newsletters (PDF/DOCX/HTML), and 8-role RBAC.</p>
+            <div class="oss-install">
+              <code>pip install AcademicSync</code>
+              <button type="button" class="copy-btn" data-copy="pip install AcademicSync" aria-label="Copy pip install AcademicSync">Copy</button>
+            </div>
+            <ul class="tech-list" aria-label="Package capabilities">
+              <li>OBE CO–PO Attainment</li>
+              <li>NBA / NAAC Scoring</li>
+              <li>React + SQLite</li>
+              <li>Timetable Engine</li>
+            </ul>
+            <footer class="card-actions">
+              <a href="https://pypi.org/project/AcademicSync/" target="_blank" rel="noopener noreferrer" class="card-link-btn card-link-btn--primary">PyPI Package ↗</a>
+              <a href="https://github.com/adithyaNeuralLab/AcademicSync-Academic-Activity-Automation" target="_blank" rel="noopener noreferrer" class="card-link-btn">GitHub Repo ↗</a>
+            </footer>
+          </article>
+
+          <article class="oss-card">
+            <div class="oss-top">
+              <span class="badge badge--accent">PyPI · v0.2.2</span>
+              <span class="mono-note">MIT · Multi-Modal</span>
+            </div>
+            <div class="oss-title-row">
+              <h3>DataSentinel (<code>datasentinel-ai</code>)</h3>
+              <p class="oss-cli">CLI: <code>datasentinel</code> · Server: <code>datasentinel serve</code></p>
+            </div>
+            <p class="oss-desc">End-to-end dataset reliability, validation, cleaning, and monitoring platform supporting tabular, time-series, text, image, audio, video, geospatial, medical (DICOM/NIfTI), and genomic (FASTA/VCF) data. Features 6 core analyzers (Quality, Distribution Shift, Outliers, Duplicates, Data Leakage, Feature Inconsistencies), PII/PHI privacy masking, Polars/Dask/PySpark adapters, and FastAPI/HTML/PDF reports.</p>
+            <div class="oss-install">
+              <code>pip install datasentinel-ai</code>
+              <button type="button" class="copy-btn" data-copy="pip install datasentinel-ai" aria-label="Copy pip install datasentinel-ai">Copy</button>
+            </div>
+            <ul class="tech-list" aria-label="Package capabilities">
+              <li>6 Reliability Analyzers</li>
+              <li>PII / PHI Privacy</li>
+              <li>PySpark &amp; Polars</li>
+              <li>FastAPI Server</li>
+            </ul>
+            <footer class="card-actions">
+              <a href="https://pypi.org/project/datasentinel-ai/" target="_blank" rel="noopener noreferrer" class="card-link-btn card-link-btn--primary">PyPI Package ↗</a>
+              <a href="https://github.com/adithyaNeuralLab/DataSentinel" target="_blank" rel="noopener noreferrer" class="card-link-btn">GitHub Repo ↗</a>
+            </footer>
+          </article>
+        </div>
+
+        <p id="copy-status" class="visually-hidden" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section id="projects-catalog" class="section" aria-label="Projects Catalog">
+      <div class="container">
+        <div class="section-header section-header--split">
+          <div>
+            <p class="section-kicker">GitHub Repositories &amp; Academic Works</p>
+            <h2>Engineering &amp; Academic Projects</h2>
+          </div>
 
           <div class="filter-bar" role="group" aria-label="Filter projects by domain">
-            <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All (7)</button>
-            <button type="button" class="filter-btn" data-filter="ai-vision" aria-pressed="false">AI &amp; Vision</button>
+            <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All (14)</button>
+            <button type="button" class="filter-btn" data-filter="ai-vision" aria-pressed="false">AI, NLP &amp; Vision</button>
             <button type="button" class="filter-btn" data-filter="bigdata-ml" aria-pressed="false">Big Data &amp; ML</button>
-            <button type="button" class="filter-btn" data-filter="web-mobile" aria-pressed="false">Web &amp; Mobile</button>
+            <button type="button" class="filter-btn" data-filter="web-mobile" aria-pressed="false">Full-Stack &amp; Apps</button>
           </div>
         </div>
 
         <p id="project-count-status" class="visually-hidden" aria-live="polite"></p>
 
         <div class="projects-grid" id="projects-grid">
+          <article class="project-card" data-category="web-mobile">
+            <div class="project-top">
+              <span class="project-year">2026 · v3.0.0</span>
+              <span class="project-domain">Full-Stack &amp; Apps</span>
+            </div>
+            <h3>Smart Academic Attendance &amp; Student Monitoring Ecosystem</h3>
+            <p class="project-desc">Offline-capable PWA and campus attendance platform featuring dynamic QR + Haversine GPS geofencing, RFID/NFC terminals, consent-gated biometric check-in, AI defaulter trajectory prediction, HoD SHA-256 register countersigning, parent portal, and AES-256-GCM backups.</p>
+            <ul class="tech-list" aria-label="Technologies used">
+              <li>Node.js &amp; Express</li>
+              <li>MongoDB</li>
+              <li>PWA &amp; SSE</li>
+              <li>AI Prediction</li>
+            </ul>
+            <footer class="card-actions">
+              <a href="https://github.com/adithyaNeuralLab/Smart-Attendance" target="_blank" rel="noopener noreferrer" class="card-link-btn">GitHub Repo ↗</a>
+            </footer>
+          </article>
+
+          <article class="project-card" data-category="web-mobile">
+            <div class="project-top">
+              <span class="project-year">2026 · v4.0.0</span>
+              <span class="project-domain">Full-Stack &amp; Apps</span>
+            </div>
+            <h3>AI-Driven Smart Campus Complaint Management (CMS)</h3>
+            <p class="project-desc">Institutional grievance redressal and campus governance platform with 7-role RBAC, TOTP 2FA, Google/Microsoft SSO, AI chatbot, sentiment/frustration scoring, voice dictation, image/video defect classification, 1h Emergency SOS dispatch, SLA escalation, and NAAC/NBA compliance reporting.</p>
+            <ul class="tech-list" aria-label="Technologies used">
+              <li>React 19 &amp; Express 5</li>
+              <li>MongoDB</li>
+              <li>AI / NLP</li>
+              <li>Docker &amp; .exe</li>
+            </ul>
+            <footer class="card-actions">
+              <a href="https://github.com/adithyaNeuralLab/Complaint-Management-System-CMS-" target="_blank" rel="noopener noreferrer" class="card-link-btn">GitHub Repo ↗</a>
+            </footer>
+          </article>
+
+          <article class="project-card" data-category="web-mobile">
+            <div class="project-top">
+              <span class="project-year">2026 · v3.0</span>
+              <span class="project-domain">Full-Stack &amp; Apps</span>
+            </div>
+            <h3>Smart Library Management System</h3>
+            <p class="project-desc">AI digital library platform for engineering campuses featuring an AI Library Assistant, hybrid recommendation engine, PDF summarization &amp; quiz generator, OCR book-cover metadata extraction, QR/Barcode/RFID issue-return, VTU syllabus discovery, TOTP 2FA, and standalone Windows installer.</p>
+            <ul class="tech-list" aria-label="Technologies used">
+              <li>React 19 &amp; Tailwind v4</li>
+              <li>Express 5 &amp; MongoDB</li>
+              <li>OCR &amp; Recharts</li>
+              <li>Windows .exe</li>
+            </ul>
+            <footer class="card-actions">
+              <a href="https://github.com/adithyaNeuralLab/Smart-Library" target="_blank" rel="noopener noreferrer" class="card-link-btn">GitHub Repo ↗</a>
+            </footer>
+          </article>
+
+          <article class="project-card" data-category="ai-vision">
+            <div class="project-top">
+              <span class="project-year">2026 · v3.0.0</span>
+              <span class="project-domain">AI, NLP &amp; Vision</span>
+            </div>
+            <h3>AI NewsHub — Multilingual Aggregation &amp; Recommendation</h3>
+            <p class="project-desc">AI-powered news ecosystem featuring multi-length extractive summarization, 7-language regional translation (English, Kannada, Hindi, Tamil, Telugu, Marathi, Bengali), Web Speech TTS audio player, conversational Q&amp;A, fake-news/bias auditing, Jaccard clustering, and A/B-tested hybrid recommendations.</p>
+            <ul class="tech-list" aria-label="Technologies used">
+              <li>Node.js 22 &amp; Express</li>
+              <li>MongoDB</li>
+              <li>NLP &amp; Multilingual TTS</li>
+              <li>Docker</li>
+            </ul>
+            <footer class="card-actions">
+              <a href="https://github.com/adithyaNeuralLab/AI-News-Recommendation" target="_blank" rel="noopener noreferrer" class="card-link-btn">GitHub Repo ↗</a>
+              <a href="https://github.com/adithyaNeuralLab/AI-News-Recommendation/releases/tag/v3.0.0" target="_blank" rel="noopener noreferrer" class="card-link-btn card-link-btn--primary">Release v3.0.0 ↗</a>
+            </footer>
+          </article>
+
+          <article class="project-card" data-category="bigdata-ml">
+            <div class="project-top">
+              <span class="project-year">2026 · v3.0.0</span>
+              <span class="project-domain">Big Data &amp; ML</span>
+            </div>
+            <h3>Smart Hospital Patient Record Analytics &amp; Enterprise HIMS</h3>
+            <p class="project-desc">Clinical analytics and hospital management platform powered by MongoDB Aggregation Pipelines, Socket.IO, and React 18. Includes AI Clinical Decision Support (CDSS), medical imaging research assist, WebRTC telemedicine, EHR Vault, LIMS/ICU/EMS triage, predictive analytics, and no-code report builder.</p>
+            <ul class="tech-list" aria-label="Technologies used">
+              <li>MongoDB Pipelines</li>
+              <li>React 18 &amp; Express</li>
+              <li>Clinical AI</li>
+              <li>Socket.IO &amp; WebRTC</li>
+            </ul>
+            <footer class="card-actions">
+              <a href="https://github.com/adithyaNeuralLab/Smart-Hospital-Patient-Record-Analytics" target="_blank" rel="noopener noreferrer" class="card-link-btn">GitHub Repo ↗</a>
+            </footer>
+          </article>
+
+          <article class="project-card" data-category="web-mobile">
+            <div class="project-top">
+              <span class="project-year">2026 · v3.0.0</span>
+              <span class="project-domain">Full-Stack &amp; Apps</span>
+            </div>
+            <h3>AI-Powered Personal Finance &amp; Expense Tracker</h3>
+            <p class="project-desc">Offline-first personal finance desktop and web app with an AI Financial Assistant, Naive Bayes auto-categorization, Tesseract.js receipt OCR, bank statement import (CSV/PDF/XLS), net worth &amp; subscription tracking, forecasting, TOTP 2FA, and Electron Windows installer.</p>
+            <ul class="tech-list" aria-label="Technologies used">
+              <li>React &amp; TypeScript</li>
+              <li>Electron &amp; Node.js</li>
+              <li>Tesseract.js OCR</li>
+              <li>MongoDB</li>
+            </ul>
+            <footer class="card-actions">
+              <a href="https://github.com/adithyaNeuralLab/Smart-Expense-Tracker" target="_blank" rel="noopener noreferrer" class="card-link-btn">GitHub Repo ↗</a>
+            </footer>
+          </article>
+
+          <article class="project-card" data-category="web-mobile">
+            <div class="project-top">
+              <span class="project-year">2021–2026 · v2.0.1</span>
+              <span class="project-domain">Full-Stack &amp; Apps</span>
+            </div>
+            <h3>Pharmacia DBMS — Pharmacy Management System</h3>
+            <p class="project-desc">Evolved from the Drug Database Management System into a full PHP &amp; MySQL/MariaDB pharmacy suite with Admin &amp; Pharmacist portals, batch-wise FEFO inventory, USB &amp; camera barcode POS billing, EAN-13 generation, auto-reorder POs, digital prescriptions, and drug interaction checks.</p>
+            <ul class="tech-list" aria-label="Technologies used">
+              <li>PHP 8 &amp; Vanilla JS</li>
+              <li>MySQL / MariaDB</li>
+              <li>Barcode POS &amp; FEFO</li>
+              <li>Windows Installer</li>
+            </ul>
+            <footer class="card-actions">
+              <a href="https://github.com/adithyaNeuralLab/Pharmacy" target="_blank" rel="noopener noreferrer" class="card-link-btn">GitHub Repo ↗</a>
+            </footer>
+          </article>
+
           <article class="project-card" data-category="ai-vision">
             <div class="project-top">
               <span class="project-year">2024</span>
-              <span class="project-domain">AI &amp; Vision</span>
+              <span class="project-domain">AI, NLP &amp; Vision</span>
             </div>
             <h3>YOLO-Based Facial Recognition System with Liveness Detection and Anti-Spoofing</h3>
             <p class="project-desc">Integrates YOLO for real-time face detection with deep learning and machine learning to dynamically analyze facial movements and features for liveness detection and anti-spoofing against photos, masks, and videos, targeting banking, border control, and healthcare.</p>
@@ -126,6 +439,23 @@
               <li>Computer Vision</li>
               <li>Deep Learning</li>
             </ul>
+          </article>
+
+          <article class="project-card" data-category="ai-vision">
+            <div class="project-top">
+              <span class="project-year">2024 · Pinned</span>
+              <span class="project-domain">AI, NLP &amp; Vision</span>
+            </div>
+            <h3>Cats vs. Dogs Classification with Transfer-Learning CNNs</h3>
+            <p class="project-desc">Comparative image classification study benchmarking five TensorFlow/Keras pretrained CNN architectures — VGG16, ResNet101, Xception, MobileNet, and EfficientNetB3 — with <code>ImageDataGenerator</code> augmentation on Kaggle's Cats vs. Dogs dataset.</p>
+            <ul class="tech-list" aria-label="Technologies used">
+              <li>TensorFlow &amp; Keras</li>
+              <li>Transfer Learning</li>
+              <li>VGG16 / EfficientNetB3</li>
+            </ul>
+            <footer class="card-actions">
+              <a href="https://github.com/adithyaNeuralLab/Cat-and-Dog-Classification-using-State-of-Art-models" target="_blank" rel="noopener noreferrer" class="card-link-btn">GitHub Repo ↗</a>
+            </footer>
           </article>
 
           <article class="project-card" data-category="bigdata-ml">
@@ -144,73 +474,70 @@
 
           <article class="project-card" data-category="bigdata-ml">
             <div class="project-top">
-              <span class="project-year">2024</span>
+              <span class="project-year">2024 · Pinned</span>
               <span class="project-domain">Big Data &amp; ML</span>
             </div>
             <h3>Chronic Kidney Disease (CKD) Prediction</h3>
-            <p class="project-desc">Applied supervised machine learning models on a Kaggle clinical dataset to identify chronic kidney disease, achieving a strong success rate on test data.</p>
+            <p class="project-desc">Performs exploratory data analysis (Matplotlib, Seaborn, Plotly) and benchmarks six Scikit-learn classifiers (Random Forest, Logistic Regression, KNN, Decision Tree, AdaBoost, SVC) on 400 clinical records with 25 features, achieving 0.98–1.00 test accuracy.</p>
             <ul class="tech-list" aria-label="Technologies used">
-              <li>Predictive Modeling</li>
-              <li>Classification</li>
-              <li>Kaggle Dataset</li>
-            </ul>
-          </article>
-
-          <article class="project-card" data-category="bigdata-ml">
-            <div class="project-top">
-              <span class="project-year">2023</span>
-              <span class="project-domain">Big Data &amp; ML</span>
-            </div>
-            <h3>Breast Cancer Prediction using Machine Learning</h3>
-            <p class="project-desc">Evaluates Logistic Regression, K-NN, SVM, Random Forest, and Decision Tree on the UCI Breast Cancer dataset (569 instances, 31 attributes), deploying the best-performing classifier as the backend for a web application that classifies tumors as benign or malignant.</p>
-            <ul class="tech-list" aria-label="Technologies used">
-              <li>Comparative ML</li>
-              <li>Web Interface</li>
+              <li>Python &amp; Scikit-learn</li>
+              <li>EDA &amp; Plotly</li>
               <li>Healthcare AI</li>
             </ul>
+            <footer class="card-actions">
+              <a href="https://github.com/adithyaNeuralLab/CKD" target="_blank" rel="noopener noreferrer" class="card-link-btn">GitHub Repo ↗</a>
+            </footer>
           </article>
 
           <article class="project-card" data-category="bigdata-ml">
             <div class="project-top">
-              <span class="project-year">2023</span>
+              <span class="project-year">2023 · Pinned</span>
+              <span class="project-domain">Big Data &amp; ML</span>
+            </div>
+            <h3>Breast Cancer Prediction using Machine Learning &amp; OCR</h3>
+            <p class="project-desc">Evaluates Logistic Regression, K-NN, SVM, Random Forest, and Decision Tree on the Wisconsin Diagnostic Breast Cancer dataset (569 samples, 30 clinical features) and deploys a Flask web app supporting both manual entry and Tesseract OCR lab report upload.</p>
+            <ul class="tech-list" aria-label="Technologies used">
+              <li>Python &amp; Flask</li>
+              <li>Random Forest</li>
+              <li>Pytesseract OCR</li>
+            </ul>
+            <footer class="card-actions">
+              <a href="https://github.com/adithyaNeuralLab/Breast-Cancer-" target="_blank" rel="noopener noreferrer" class="card-link-btn">GitHub Repo ↗</a>
+            </footer>
+          </article>
+
+          <article class="project-card" data-category="bigdata-ml">
+            <div class="project-top">
+              <span class="project-year">2023 · Pinned</span>
               <span class="project-domain">Big Data &amp; ML</span>
             </div>
             <h3>Big Mart Sales Analysis and Management</h3>
-            <p class="project-desc">Builds a predictive machine learning model to forecast product-level sales at specific BigMart stores and identify key product and store attributes that drive sales growth.</p>
+            <p class="project-desc">Builds a predictive regression machine learning model to forecast product-level sales across BigMart retail outlets and identify key product and store attributes driving revenue growth.</p>
             <ul class="tech-list" aria-label="Technologies used">
               <li>Regression</li>
               <li>Forecasting</li>
               <li>Data Analytics</li>
             </ul>
+            <footer class="card-actions">
+              <a href="https://github.com/adithyaNeuralLab/BIGMART" target="_blank" rel="noopener noreferrer" class="card-link-btn">GitHub Repo ↗</a>
+            </footer>
           </article>
 
           <article class="project-card" data-category="web-mobile">
             <div class="project-top">
-              <span class="project-year">2021</span>
-              <span class="project-domain">Web &amp; Mobile</span>
+              <span class="project-year">2021 · Pinned</span>
+              <span class="project-domain">Full-Stack &amp; Apps</span>
             </div>
-            <h3>Dictionary Application</h3>
-            <p class="project-desc">Designed an Android dictionary application providing fast word definitions, synonyms, pronunciations, etymologies, and vocabulary-building features using Java, HTML, CSS, Android Studio, Jitsi Meet SDK, and Firebase.</p>
+            <h3>Android English Dictionary Application</h3>
+            <p class="project-desc">Native Android English dictionary app in Java consuming the Free Dictionary API via Retrofit, OkHttp, and Gson, featuring homograph merging, MediaPlayer + Android TextToSpeech audio pronunciation, clickable synonym/antonym chips, search history, and bookmarks.</p>
             <ul class="tech-list" aria-label="Technologies used">
-              <li>Java</li>
-              <li>Android Studio</li>
-              <li>Firebase</li>
-              <li>Jitsi Meet SDK</li>
+              <li>Java &amp; Android Studio</li>
+              <li>Retrofit &amp; OkHttp</li>
+              <li>TextToSpeech</li>
             </ul>
-          </article>
-
-          <article class="project-card" data-category="web-mobile">
-            <div class="project-top">
-              <span class="project-year">2021</span>
-              <span class="project-domain">Web &amp; Mobile</span>
-            </div>
-            <h3>Drug Database Management System</h3>
-            <p class="project-desc">Built a pharmacy database web application to manage medication records, prescriptions, and inventory with HTML/CSS frontend and MySQL (XAMPP) backend.</p>
-            <ul class="tech-list" aria-label="Technologies used">
-              <li>HTML5 &amp; CSS</li>
-              <li>MySQL</li>
-              <li>XAMPP</li>
-            </ul>
+            <footer class="card-actions">
+              <a href="https://github.com/adithyaNeuralLab/Dictionary" target="_blank" rel="noopener noreferrer" class="card-link-btn">GitHub Repo ↗</a>
+            </footer>
           </article>
         </div>
       </div>

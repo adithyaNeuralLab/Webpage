@@ -6,15 +6,15 @@ Static multi-page academic portfolio website for **Adithya M** (Assistant Profes
 
 ## Pages
 
-- `index.html` — Overview, research highlights, and featured work
+- `index.html` — Overview, portfolio directory, and Contribution to Open Source Community (6 PyPI Python packages)
 - `about.html` — Academic background and biography
 - `experience.html` — Teaching and industry experience
 - `research.html` — Funded research (CSRG), patent framework, and publications
-- `projects.html` — Academic and engineering projects with domain filtering
+- `projects.html` — Contribution to Open Source Community (Python packages on PyPI) and 14 filterable GitHub &amp; academic projects
 - `events.html` — Academic events and institutional activities
 - `talks.html` — Invited talks and workshops
 - `credentials.html` — Certifications and credentials
-- `contact.html` — Contact details and professional links
+- `contact.html` — Contact details and professional links (LinkedIn, GitHub, PyPI)
 
 ## Security & Privacy
 
