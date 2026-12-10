@@ -1276,6 +1276,7 @@
   .tech-list {
     display: flex;
     flex-wrap: wrap;
+    flex-wrap: balance;
     gap: 0.4rem;
     padding-block-start: 0.5rem;
     border-block-start: 1px solid var(--border);
@@ -1288,6 +1289,137 @@
     border-radius: 0.35rem;
     background-color: var(--bg-tint);
     color: var(--ink-muted);
+  }
+
+  /* Open Source Community & Python Packages */
+  .section-actions {
+    display: flex;
+    flex-wrap: wrap;
+    flex-wrap: balance;
+    gap: 0.6rem;
+    margin-block-start: 1.25rem;
+  }
+
+  .oss-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 20.5rem), 1fr));
+    gap: 1.25rem;
+  }
+
+  .oss-card {
+    container: oss-card / inline-size;
+    min-inline-size: 0;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 1.35rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    box-shadow: var(--shadow-sm);
+    transition: border-color 180ms ease, box-shadow 180ms ease, translate 180ms ease;
+  }
+
+  .oss-card:hover {
+    border-color: color-mix(in oklab, var(--accent) 45%, var(--border));
+    box-shadow: var(--shadow-md);
+
+    @media (prefers-reduced-motion: no-preference) {
+      translate: 0 -2px;
+    }
+  }
+
+  .oss-top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.45rem;
+  }
+
+  .oss-title-row {
+    display: grid;
+    gap: 0.25rem;
+  }
+
+  .oss-cli {
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    color: var(--ink-muted);
+  }
+
+  .oss-desc {
+    color: var(--ink-muted);
+    font-size: 0.94rem;
+    flex: 1 0 auto;
+  }
+
+  .oss-install {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.6rem;
+    padding: 0.45rem 0.55rem 0.45rem 0.75rem;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border);
+    background-color: var(--bg-tint);
+    min-inline-size: 0;
+  }
+
+  .oss-install code {
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    color: var(--ink);
+    overflow-x: auto;
+    white-space: nowrap;
+    min-inline-size: 0;
+  }
+
+  .card-actions {
+    display: flex;
+    flex-wrap: wrap;
+    flex-wrap: balance;
+    align-items: center;
+    gap: 0.5rem;
+    padding-block-start: 0.55rem;
+    border-block-start: 1px solid var(--border);
+  }
+
+  .card-link-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    min-block-size: 2rem;
+    padding: 0.28rem 0.75rem;
+    border-radius: var(--radius-pill);
+    border: 1px solid var(--border);
+    background-color: var(--surface);
+    color: var(--accent);
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition: border-color 150ms ease, background-color 150ms ease;
+  }
+
+  .card-link-btn:hover {
+    border-color: var(--accent);
+    background-color: var(--accent-soft);
+    text-decoration: none;
+  }
+
+  .card-link-btn--primary {
+    background-color: var(--accent-soft);
+    border-color: color-mix(in oklab, var(--accent) 30%, var(--border));
+  }
+
+  .section-footer-cta {
+    margin-block-start: 1.75rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
   }
 
   /* Credentials (Education + Skills) */
@@ -1987,7 +2119,8 @@
 @media (pointer: coarse) {
   .nav-link,
   .filter-btn,
-  .copy-btn {
+  .copy-btn,
+  .card-link-btn {
     min-block-size: 2.75rem;
   }
 }
@@ -2002,6 +2135,9 @@
   .feature-box,
   .pub-item,
   .project-card,
+  .oss-card,
+  .oss-install,
+  .card-link-btn,
   .edu-item,
   .skill-group,
   .info-card,
@@ -2074,6 +2210,7 @@
   .timeline-item,
   .feature-box,
   .project-card,
+  .oss-card,
   .showcase-card,
   .edu-item,
   .contact-card {

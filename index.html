@@ -207,9 +207,9 @@
           <a href="projects.html" class="division-link">
             <article class="division-card">
               <span class="division-kicker">04 · Works</span>
-              <h3>Academic Projects</h3>
-              <p>Seven filterable engineering projects across AI &amp; computer vision, PySpark big data, and web/mobile apps.</p>
-              <span class="division-cta">Browse projects →</span>
+              <h3>Projects &amp; Open Source</h3>
+              <p>14 filterable AI, big data, and full-stack projects alongside 6 open-source PyPI Python packages.</p>
+              <span class="division-cta">Browse projects &amp; packages →</span>
             </article>
           </a>
 
@@ -244,10 +244,187 @@
             <article class="division-card">
               <span class="division-kicker">08 · Connect</span>
               <h3>Contact &amp; Links</h3>
-              <p>Academic and personal emails, phone, LinkedIn profile, and departmental address at CEC Mangaluru.</p>
+              <p>Academic and personal emails, phone, LinkedIn, GitHub, PyPI, and departmental address at CEC Mangaluru.</p>
               <span class="division-cta">Get in touch →</span>
             </article>
           </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="open-source" class="section" aria-labelledby="opensource-heading">
+      <div class="container">
+        <div class="section-header section-header--split">
+          <div>
+            <p class="section-kicker">Open Source Community · PyPI &amp; GitHub</p>
+            <h2 id="opensource-heading">Contribution to Open Source Community</h2>
+            <p class="page-lead">
+              Six MIT-licensed Python packages published to PyPI under <strong>adithyam_Pypi</strong> and maintained on GitHub, built for offline testing, academic research automation, ML reproducibility, dependency security, dataset validation, and institutional workflows.
+            </p>
+          </div>
+          <div class="section-actions">
+            <a href="https://pypi.org/user/adithyam_Pypi/" target="_blank" rel="noopener noreferrer" class="button button--secondary">PyPI Maintainer Profile ↗</a>
+            <a href="https://github.com/adithyaNeuralLab" target="_blank" rel="noopener noreferrer" class="button button--secondary">GitHub Profile ↗</a>
+          </div>
+        </div>
+
+        <div class="oss-grid">
+          <article class="oss-card">
+            <div class="oss-top">
+              <span class="badge badge--accent">PyPI · v0.2.1</span>
+              <span class="mono-note">MIT · Python ≥ 3.9 · Zero-Dep</span>
+            </div>
+            <div class="oss-title-row">
+              <h3>TestPilot (<code>testpilot-offline</code>)</h3>
+              <p class="oss-cli">CLI: <code>testpilot</code> · Local Studio: <code>testpilot ui</code></p>
+            </div>
+            <p class="oss-desc">100% offline automated Python test generator using AI-free symbolic execution, constraint solving, AST mutation testing, fuzzing, property-based tests, and MC/DC coverage.</p>
+            <div class="oss-install">
+              <code>pip install testpilot-offline</code>
+              <button type="button" class="copy-btn" data-copy="pip install testpilot-offline" aria-label="Copy pip install testpilot-offline">Copy</button>
+            </div>
+            <ul class="tech-list" aria-label="Package highlights">
+              <li>Symbolic Execution</li>
+              <li>Mutation &amp; Fuzzing</li>
+              <li>MC/DC &amp; SARIF</li>
+            </ul>
+            <footer class="card-actions">
+              <a href="https://pypi.org/project/testpilot-offline/" target="_blank" rel="noopener noreferrer" class="card-link-btn card-link-btn--primary">PyPI ↗</a>
+              <a href="https://github.com/adithyaNeuralLab/TestPilot" target="_blank" rel="noopener noreferrer" class="card-link-btn">GitHub ↗</a>
+            </footer>
+          </article>
+
+          <article class="oss-card">
+            <div class="oss-top">
+              <span class="badge badge--accent">PyPI · v0.2.1</span>
+              <span class="mono-note">MIT · Python ≥ 3.10 · Zero-Dep</span>
+            </div>
+            <div class="oss-title-row">
+              <h3>PaperFlow (<code>paperflow-automator</code>)</h3>
+              <p class="oss-cli">CLI: <code>paperflow</code> · Web App: <code>paperflow serve</code></p>
+            </div>
+            <p class="oss-desc">Zero-dependency research paper preparation automator for PDF metadata/OCR extraction, BibTeX/RIS parsing, 13+ citation styles, multi-database literature search, RAG Q&amp;A, and PRISMA 2020 SLR.</p>
+            <div class="oss-install">
+              <code>pip install paperflow-automator</code>
+              <button type="button" class="copy-btn" data-copy="pip install paperflow-automator" aria-label="Copy pip install paperflow-automator">Copy</button>
+            </div>
+            <ul class="tech-list" aria-label="Package highlights">
+              <li>PRISMA 2020 SLR</li>
+              <li>BibTeX &amp; DOI</li>
+              <li>TF-IDF RAG</li>
+            </ul>
+            <footer class="card-actions">
+              <a href="https://pypi.org/project/paperflow-automator/" target="_blank" rel="noopener noreferrer" class="card-link-btn card-link-btn--primary">PyPI ↗</a>
+              <a href="https://github.com/adithyaNeuralLab/PaperFlow-Research-Paper-Preparation-Automator" target="_blank" rel="noopener noreferrer" class="card-link-btn">GitHub ↗</a>
+            </footer>
+          </article>
+
+          <article class="oss-card">
+            <div class="oss-top">
+              <span class="badge badge--accent">PyPI · v0.2.0</span>
+              <span class="mono-note">MIT · Python ≥ 3.9</span>
+            </div>
+            <div class="oss-title-row">
+              <h3>MLRepro (<code>mlrepro</code>)</h3>
+              <p class="oss-cli">CLI: <code>mlrepro</code> · Dashboard: <code>mlrepro serve</code></p>
+            </div>
+            <p class="oss-desc">Automated ML reproducibility engine capturing SHA-256 dataset versions, seeds, Git state, and GPU telemetry with PSI/KS drift checks, leakage audits, 0–100 scoring, and Docker/Conda export.</p>
+            <div class="oss-install">
+              <code>pip install mlrepro</code>
+              <button type="button" class="copy-btn" data-copy="pip install mlrepro" aria-label="Copy pip install mlrepro">Copy</button>
+            </div>
+            <ul class="tech-list" aria-label="Package highlights">
+              <li>Drift &amp; Leakage</li>
+              <li>PyTorch &amp; sklearn</li>
+              <li>Docker / Conda</li>
+            </ul>
+            <footer class="card-actions">
+              <a href="https://pypi.org/project/mlrepro/" target="_blank" rel="noopener noreferrer" class="card-link-btn card-link-btn--primary">PyPI ↗</a>
+              <a href="https://github.com/adithyaNeuralLab/MLRepro-Machine-Learning-Reproducibility-Automator-" target="_blank" rel="noopener noreferrer" class="card-link-btn">GitHub ↗</a>
+            </footer>
+          </article>
+
+          <article class="oss-card">
+            <div class="oss-top">
+              <span class="badge badge--accent">PyPI · v1.0.0</span>
+              <span class="mono-note">MIT · Python ≥ 3.10</span>
+            </div>
+            <div class="oss-title-row">
+              <h3>DependencyImpact</h3>
+              <p class="oss-cli">CLI: <code>dependency-impact</code> / <code>depimpact</code></p>
+            </div>
+            <p class="oss-desc">Automated dependency change, CVE, and migration analyzer with AST call-graph impact tracing, OSV.dev advisory audits, CycloneDX/SPDX SBOM export, sandboxed upgrade simulation, and diff patches.</p>
+            <div class="oss-install">
+              <code>pip install DependencyImpact</code>
+              <button type="button" class="copy-btn" data-copy="pip install DependencyImpact" aria-label="Copy pip install DependencyImpact">Copy</button>
+            </div>
+            <ul class="tech-list" aria-label="Package highlights">
+              <li>AST Call Graph</li>
+              <li>CVE &amp; SBOM</li>
+              <li>Migration Patches</li>
+            </ul>
+            <footer class="card-actions">
+              <a href="https://pypi.org/project/DependencyImpact/" target="_blank" rel="noopener noreferrer" class="card-link-btn card-link-btn--primary">PyPI ↗</a>
+              <a href="https://github.com/adithyaNeuralLab/DependencyImpact" target="_blank" rel="noopener noreferrer" class="card-link-btn">GitHub ↗</a>
+            </footer>
+          </article>
+
+          <article class="oss-card">
+            <div class="oss-top">
+              <span class="badge badge--accent">PyPI · v1.0.1</span>
+              <span class="mono-note">MIT · Python ≥ 3.10 · Zero-Dep</span>
+            </div>
+            <div class="oss-title-row">
+              <h3>AcademicSync</h3>
+              <p class="oss-cli">CLI: <code>academicsync</code> · React UI: <code>academicsync serve</code></p>
+            </div>
+            <p class="oss-desc">Academic activity automation package with React + SQLite dashboard covering conflict-free timetabling, OBE CO–PO/PSO attainment, VTU result gates, NBA SAR / NAAC SSR scoring, and 8-role RBAC.</p>
+            <div class="oss-install">
+              <code>pip install AcademicSync</code>
+              <button type="button" class="copy-btn" data-copy="pip install AcademicSync" aria-label="Copy pip install AcademicSync">Copy</button>
+            </div>
+            <ul class="tech-list" aria-label="Package highlights">
+              <li>OBE CO–PO</li>
+              <li>NBA / NAAC</li>
+              <li>React + SQLite</li>
+            </ul>
+            <footer class="card-actions">
+              <a href="https://pypi.org/project/AcademicSync/" target="_blank" rel="noopener noreferrer" class="card-link-btn card-link-btn--primary">PyPI ↗</a>
+              <a href="https://github.com/adithyaNeuralLab/AcademicSync-Academic-Activity-Automation" target="_blank" rel="noopener noreferrer" class="card-link-btn">GitHub ↗</a>
+            </footer>
+          </article>
+
+          <article class="oss-card">
+            <div class="oss-top">
+              <span class="badge badge--accent">PyPI · v0.2.2</span>
+              <span class="mono-note">MIT · Multi-Modal</span>
+            </div>
+            <div class="oss-title-row">
+              <h3>DataSentinel (<code>datasentinel-ai</code>)</h3>
+              <p class="oss-cli">CLI: <code>datasentinel</code> · API: <code>datasentinel serve</code></p>
+            </div>
+            <p class="oss-desc">End-to-end dataset reliability, validation, and cleaning platform across tabular, time-series, text, vision, audio, medical, and genomic data with 6 analyzers, PII/PHI privacy masking, and FastAPI.</p>
+            <div class="oss-install">
+              <code>pip install datasentinel-ai</code>
+              <button type="button" class="copy-btn" data-copy="pip install datasentinel-ai" aria-label="Copy pip install datasentinel-ai">Copy</button>
+            </div>
+            <ul class="tech-list" aria-label="Package highlights">
+              <li>6 Core Analyzers</li>
+              <li>PII / PHI Privacy</li>
+              <li>PySpark &amp; FastAPI</li>
+            </ul>
+            <footer class="card-actions">
+              <a href="https://pypi.org/project/datasentinel-ai/" target="_blank" rel="noopener noreferrer" class="card-link-btn card-link-btn--primary">PyPI ↗</a>
+              <a href="https://github.com/adithyaNeuralLab/DataSentinel" target="_blank" rel="noopener noreferrer" class="card-link-btn">GitHub ↗</a>
+            </footer>
+          </article>
+        </div>
+
+        <p id="copy-status" class="visually-hidden" aria-live="polite"></p>
+
+        <div class="section-footer-cta">
+          <p class="mono-note">All 6 packages are MIT-licensed and installable directly via pip.</p>
+          <a href="projects.html" class="button button--primary">Explore Full Package Details &amp; 14 Projects →</a>
         </div>
       </div>
     </section>

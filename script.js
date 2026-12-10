@@ -194,7 +194,7 @@
   const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const revealTargets = Array.from(
     document.querySelectorAll(
-      ".division-card, .timeline-item, .feature-box, .project-card, .showcase-card, .edu-item, .info-card"
+      ".division-card, .timeline-item, .feature-box, .project-card, .oss-card, .showcase-card, .edu-item, .info-card"
     )
   );
 
